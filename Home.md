@@ -15,6 +15,10 @@ provides the browser interface; you need a separate, running Hermes Gateway.
 - [Update Athena](Updating-Athena)
 - [Troubleshooting](Troubleshooting)
 
+## For developers
+
+- [Update the Hermes Desktop renderer version](Updating-Hermes-Desktop-Renderer)
+
 Athena is intended for private networks and is not hardened for the public
 internet. See the [project repository](https://github.com/jtenniswood/athena)
 for source code, releases, and the full README.
