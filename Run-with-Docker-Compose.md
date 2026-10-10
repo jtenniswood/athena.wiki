@@ -5,6 +5,9 @@ Docker Compose is optional. For a direct `docker run` setup, see [Quick start](Q
 Athena serves the web app and proxies requests to a Hermes Gateway that you run
 separately. The Compose service does not start a gateway or model runtime.
 
+For identity-provider sign-in, follow [Set up OIDC](Set-up-OIDC) after configuring
+the backend connection and HTTPS access.
+
 ## 1. Create the environment file
 
 Create `.env.hermes-web` in the directory where you will keep `compose.yml`.
